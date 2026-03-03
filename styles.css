@@ -354,25 +354,27 @@ footer {
 
 @media (max-width: 1024px) {
 
-  .container {
-    padding: 80px 40px;
+  .nav-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;   /* IMPORTANT */
   }
 
-  .hero-grid {
-    grid-template-columns: 1fr 1fr;
-    gap: 60px;
+  nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
   }
 
-  .hero-content h1 {
-    font-size: 40px;
+  nav a {
+    font-size: 14px;
   }
 
-  .card-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .cta-inner {
-    gap: 40px;
+  .btn-primary {
+    padding: 10px 16px;
+    font-size: 14px;
+    white-space: nowrap;   /* IMPORTANT */
   }
 
 }
